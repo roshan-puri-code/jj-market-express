@@ -1,0 +1,7 @@
+streamlit
+duckdb>=2.0.0
+scikit-learn==1.9.1
+joblib
+pandas
+numpy
+plotly
